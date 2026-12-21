@@ -138,6 +138,7 @@ This is the authoritative feature list for the Crave Recipes Android app. Use it
 - [x] Git username set globally to zero-noise-dev (2 Jun 2026)
 - [x] Hero image replaced with hero-home-page-light.png (2 Jun 2026)
 - [x] API key wording and FAQ copy tightened — removed 'free' references, updated iOS and nutritional answers (2 Jun 2026)
+- [x] Recorded live URL in app docs; API key rotation task dropped; `store-assets/` gitignored (21 Dec 2026)
 
 ## Privacy Policy Notes
 

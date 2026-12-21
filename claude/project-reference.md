@@ -139,3 +139,19 @@ Updated the Crave Recipes landing page (`index.html`) with three fixes. Nav link
 - **API key section:** label changed to "Optional Enhancement"; headline rewritten to "Unlock the full power with a free API key"; copy now leads with "Crave works great out of the box"
 - **Contact email:** updated to `recipe@crave.co.nz` in Privacy Policy and CLAUDE.md Key Constants
 - **Committed and pushed** to master; auto-deployed to https://recipes.crave.co.nz
+
+---
+
+## Session: 21 December 2026 — Housekeeping after Crave Recipes v1.11.0 release
+
+Work this session was in the app repo (`C:\Projects\recipe-pwa`); the website itself did not change. v1.11.0 (versionCode 30) was uploaded and published on Google Play.
+
+### Changes Made
+
+- **App docs (`recipe-pwa`, commits `940e04f`, `12371b3`):** recorded v1.11.0 as published, with the Capacitor 8.7.1 security fix (advisory GHSA-rvm3-566m-v7fv affected the live 1.10.0), progress overlays, Restore file notice and Play release notes. Added the live site, privacy and Play listing URLs to the Versioning section (there is no "Play Store Publishing" section). Deleted four merged local branches.
+- **Website `CLAUDE.md`:** "Record live URL" ticked; "API key rotate/remove" task removed at the owner's request (`fee755e`).
+- **`.gitignore`:** added `store-assets/` (26 MB of Play Store screenshot PNG/JPG plus `screenshots.html`; not referenced by the site, so not committed to the Pages repo).
+
+### Not fixed
+
+- Deferred app library updates (pdfjs-dist, mammoth 1.13.1, Gradle, Capacitor 9, React 19, Vite 8) are listed in `recipe-pwa/claude/project.md` under the 19 Dec 2026 entry.
